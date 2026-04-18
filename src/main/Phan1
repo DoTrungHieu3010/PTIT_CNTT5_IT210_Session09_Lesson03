@@ -1,0 +1,8 @@
+Hệ thống cần lưu lựa chọn giao diện của người dùng trong thời gian dài cả khi tắt trình duyệt công cụ phù hợp là Cookie
+Cookie cho phép lưu dữ liệu trực tiếp trên trình duyệt và có thể thiết lập thời gian sống cụ thể,
+Session không phù hợp vì dữ liệu Session được lưu trên server và sẽ bị mất khi người dùng tắt trình duyệt
+Nên Session không thể đảm bảo việc ghi nhớ trạng thái giao diện lâu dài
+
+Về bảo mật, hệ thống có thể bị XSS khi hacker dùng JavaScript truy cập document.cookie để đánh cắp hoặc sửa dữ liệu
+để phòng tránh cần đặt HttpOnly để chặn JavaScript truy cập cookie dùng Secure để chỉ gửi qua HTTPS
+và kiểm tra dữ liệu đầu vào chỉ chấp nhận "light" hoặc "dark"
